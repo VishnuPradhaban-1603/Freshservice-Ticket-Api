@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "freshservice-tickets"
+version = "0.1.0"
+description = "Create Freshservice tickets in bulk from an Excel file"
+requires-python = ">=3.10"
+dependencies = ["pandas>=1.5", "openpyxl", "requests", "python-dotenv"]
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
